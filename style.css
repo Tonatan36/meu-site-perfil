@@ -193,3 +193,44 @@ footer {
 .social-links a:hover {
     color: var(--primary-color);
         }
+
+/* Polimento profissional (2026-12-13) */
+body{font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.container-principal{max-width:1080px;padding:32px 24px 16px}
+header{padding:48px 0 40px;border-bottom:1px solid var(--border-color);margin-bottom:56px}
+.profile-img{width:132px;height:132px;border-width:2px;box-shadow:0 8px 24px rgba(15,23,42,.10)}
+h1{letter-spacing:.04em;line-height:1.15;margin:0 0 8px}
+.subtitle{font-size:1.15rem;color:var(--text-muted);margin:0}
+.role-line{color:var(--text-muted);font-size:.95rem;margin:10px auto 0;max-width:640px}
+.tags-header{margin-top:22px}
+.header-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
+.btn{display:inline-block;padding:11px 26px;border-radius:8px;font-weight:600;font-size:.95rem;text-decoration:none}
+.btn-primary{background:var(--primary-color);color:#fff;border:1px solid var(--primary-color)}
+.btn-primary:hover{background:var(--primary-hover)}
+.btn-secondary{background:#fff;color:var(--text-main);border:1px solid var(--border-color)}
+.btn-secondary:hover{border-color:var(--primary-color);color:var(--primary-color)}
+section{margin-bottom:64px}
+h2{font-size:1.35rem;letter-spacing:.03em;margin-bottom:10px}
+.section-intro{color:var(--text-muted);margin:0 0 28px;max-width:720px}
+.lead{color:var(--text-muted);max-width:850px;line-height:1.8;font-size:1.02rem}
+.card-projeto{border-radius:14px;padding:28px;box-shadow:0 1px 3px rgba(15,23,42,.06)}
+.card-projeto:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(15,23,42,.10)}
+.card-projeto h3{color:var(--text-main);font-size:1.15rem;line-height:1.35;margin-bottom:10px}
+.card-projeto p{line-height:1.65;flex:1}
+.section-featured .card-projeto{border-top:3px solid var(--primary-color)}
+.section-studies .card-projeto{padding:22px;box-shadow:none}
+.section-studies .card-projeto h3{font-size:1rem}
+.section-studies .btn-projeto{padding:9px 16px;font-size:.85rem}
+.badge{letter-spacing:.04em;padding:4px 9px;border-radius:999px}
+.btn-projeto{border-radius:8px}
+footer{margin-top:24px}
+.footer-note{color:var(--text-muted);margin-top:28px;font-size:.82rem;letter-spacing:.06em}
+@media (max-width:640px){
+ .container-principal{padding:20px 16px 8px}
+ header{padding:32px 0 28px;margin-bottom:40px}
+ .profile-img{width:104px;height:104px}
+ .grid-projetos{grid-template-columns:1fr;gap:18px}
+ .header-actions .btn{flex:1 1 100%;text-align:center}
+ section{margin-bottom:44px}
+ .social-links a{margin:0 8px}
+}
