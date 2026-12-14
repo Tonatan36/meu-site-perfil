@@ -31,10 +31,9 @@
 
         <section id="sobre">
             <h2>Sobre Mim & Visão de Negócio</h2>
-            <p style="color: #bbb; max-width: 850px; line-height: 1.8;">
-                Estudante de Análise e Desenvolvimento de Sistemas com mais de 10 anos de experiência sólida em atendimento, área comercial e gestão de processos (suporte e CX). 
-                Meu foco atual é a transição para a <strong>Área de Dados</strong>, unindo minha vivência prática em resolver problemas de negócios com habilidades técnicas em 
-                <strong>Power BI, SQL Server, Python, Excel Avançado e automação de fluxos</strong> para transformar dados brutos em tomadas de decisão inteligentes.
+            <p style="color: var(--text-muted); max-width: 850px; line-height: 1.8;">
+                Sou de João Pessoa/PB, estudante de Análise e Desenvolvimento de Sistemas (UniFatecie, término em dezembro de 2027) e de Engenharia de Software, em transição para <strong>Analista de Dados Júnior</strong>. Tenho mais de 10 anos de experiência em atendimento, suporte, área comercial e gestão de processos; hoje sou Atendente 1 de CX e Suporte na AeC, trabalhando com indicadores como TMA, FCR e CSAT.
+                Uno essa vivência de negócio a <strong>Power BI, SQL Server, Python, Excel Avançado e automação de fluxos</strong> para transformar dados brutos em KPIs, dashboards e decisões — e aplico isso em projetos reais, usados por equipes e clientes de verdade, como os abaixo.
             </p>
         </section>
 
@@ -48,17 +47,47 @@
                 </div>
                 <div class="card-projeto" style="padding: 20px;">
                     <h3 style="font-size: 1.2rem;">⚙️ Automação & Processos</h3>
-                    <p style="font-size: 0.9rem; margin-bottom: 10px;">n8n, integração via APIs, Webhooks, mapeamento de processos e inteligência aplicada a dados.</p>
+                    <p style="font-size: 0.9rem; margin-bottom: 10px;">n8n, integração via APIs, Webhooks, mapeamento de processos, Streamlit e inteligência aplicada a dados.</p>
                 </div>
                 <div class="card-projeto" style="padding: 20px;">
                     <h3 style="font-size: 1.2rem;">💻 Desenvolvimento & Infra</h3>
-                    <p style="font-size: 0.9rem; margin-bottom: 10px;">JavaScript, React, Git, GitHub, Linux, Bash, PM2 e hospedagem de aplicações.</p>
+                    <p style="font-size: 0.9rem; margin-bottom: 10px;">HTML, CSS, JavaScript, React, Flask, Supabase, Git, GitHub, Linux, Bash, PM2 e hospedagem de aplicações.</p>
                 </div>
             </div>
         </section>
 
         <section id="projetos">
-            <h2>Projetos em Destaque</h2>
+            <h2>Projetos Reais em Uso</h2>
+            <div class="grid-projetos">
+                <div class="card-projeto">
+                    <h3>🛠️ Copiloto Técnico &amp; Comercial Aço Forte</h3>
+                    <p>Agente de balcão em Streamlit usado por uma equipe de 4 vendedores, apoiando o ERP OG1. Catálogo com 3.661 itens, busca com sinônimos, alertas de estoque baixo e ruptura, calculadoras técnicas (forro PVC, telha e bitolas), leitura de foto/PDF da lista do cliente para montar orçamento e aprendizado com as correções do vendedor.</p>
+                    <div class="badges-container"><span class="badge">Python</span><span class="badge">Streamlit</span><span class="badge">IA</span><span class="badge">Projeto real em uso</span></div>
+                </div>
+                <div class="card-projeto">
+                    <h3>📋 CRM Aço Forte + Controle de Romaneio</h3>
+                    <p>Robô em Python que lê os PDFs de pedido e orçamento do OG1, extrai cliente, valor e itens e alimenta um CRM Kanban no Supabase, com KPIs do dia, temperatura da oportunidade, follow-up e relatórios para a equipe comercial.</p>
+                    <div class="badges-container"><span class="badge">Python</span><span class="badge">Supabase</span><span class="badge">CRM</span><span class="badge">KPIs</span></div>
+                    <a href="https://github.com/Tonatan36/controle-romaneio-diario" target="_blank" class="btn-projeto">Ver no GitHub</a>
+                </div>
+                <div class="card-projeto">
+                    <h3>🏠 Aluguel Seguro</h3>
+                    <p>SaaS de gestão de aluguel no ar, em Flask com Neon Postgres: cadastro de proprietário, imóvel, inquilino e contrato, Pix direto ao proprietário com QR Code e confirmação por comprovante, multa e juros automáticos, vistoria com fotos, área e login do inquilino e linha do tempo do contrato.</p>
+                    <div class="badges-container"><span class="badge">Flask</span><span class="badge">Postgres</span><span class="badge">Pix</span><span class="badge">SaaS</span></div>
+                    <a href="https://aluguel-seguro-urvj.onrender.com" target="_blank" class="btn-projeto">Acessar o sistema</a>
+                    <a href="https://github.com/Tonatan36/aluguel-seguro" target="_blank" class="btn-projeto">Ver no GitHub</a>
+                </div>
+                <div class="card-projeto">
+                    <h3>💰 Casal Finanças</h3>
+                    <p>App web/PWA de finanças compartilhadas com HTML, CSS Tailwind, JavaScript e Supabase em tempo real: dashboard, planejamento mensal, contas recorrentes, cartões, metas, dívidas e fluxo de caixa, com pipeline em Python/Pandas para análise e exportação.</p>
+                    <div class="badges-container"><span class="badge">JavaScript</span><span class="badge">Supabase</span><span class="badge">PWA</span><span class="badge">Pandas</span></div>
+                    <a href="https://github.com/Tonatan36/casal-financas" target="_blank" class="btn-projeto">Ver no GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="estudos">
+            <h2>Estudos e Prática</h2>
             <div class="grid-projetos">
                 
                 <div class="card-projeto">
@@ -126,6 +155,15 @@
                     <a href="https://tonatan36.github.io/jogo-da-memoria/" target="_blank" class="btn-projeto">Jogar Agora</a>
                 </div>
 
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2>Vamos Conversar?</h2>
+            <p style="color: var(--text-muted); max-width: 850px; line-height: 1.8;">Busco oportunidade em João Pessoa/PB ou home office nas áreas administrativa, back-office, CX/suporte e vendas internas, enquanto sigo minha transição para Analista de Dados Júnior. Se o meu perfil fizer sentido para a sua equipe, me chama no LinkedIn ou veja meu código no GitHub.</p>
+            <div class="header-actions" style="margin-top: 20px;">
+                <a href="https://www.linkedin.com/in/ewerton-natan-b9ab5238b" target="_blank" class="btn-projeto" style="display: inline-block; width: auto; padding: 10px 25px; margin: 5px;">Conectar no LinkedIn</a>
+                <a href="https://github.com/Tonatan36" target="_blank" class="btn-projeto" style="display: inline-block; width: auto; padding: 10px 25px; margin: 5px;">Ver GitHub</a>
             </div>
         </section>
 
