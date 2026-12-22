@@ -234,3 +234,19 @@ footer{margin-top:24px}
  section{margin-bottom:44px}
  .social-links a{margin:0 8px}
 }
+
+/* Melhoria portfólio (2026-12-22): impacto, certificações, GitHub, estudos */
+.impact-numbers{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:28px auto 4px;max-width:720px}
+.impact-item{background:#fff;border:1px solid var(--border-color);border-top:3px solid var(--primary-color);border-radius:12px;padding:16px 22px;min-width:170px;flex:1}
+.impact-item strong{display:block;font-size:1.7rem;color:var(--primary-color);line-height:1.1}
+.impact-item span{color:var(--text-muted);font-size:.88rem}
+.cert-grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.cert-card{padding:20px}
+.cert-card h3{font-size:1rem;margin-bottom:6px}
+.cert-card p{margin:0;font-size:.9rem}
+.github-chart-link{display:block;background:#fff;border:1px solid var(--border-color);border-radius:12px;padding:18px;overflow-x:auto}
+.github-chart{max-width:100%;height:auto;display:block;margin:0 auto}
+.studies-more{grid-column:1/-1;background:#fff;border:1px solid var(--border-color);border-radius:12px;padding:16px 20px}
+.studies-more summary{cursor:pointer;font-weight:600;color:var(--primary-color)}
+.studies-more-grid{margin-top:18px}
+@media (max-width:640px){.impact-item{min-width:140px}}
